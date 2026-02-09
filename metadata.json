@@ -1,0 +1,5 @@
+{
+  "name": "Mythic Forge: MTG Creator",
+  "description": "Generate unique, high-quality Magic: The Gathering cards using Gemini for design and Imagen for stunning custom artwork.",
+  "requestFramePermissions": []
+}
